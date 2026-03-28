@@ -1,6 +1,6 @@
 ## Hi there 👋
 <h1 align="center">Hi 👋, I'm Balaji</h1>
-<h3 align="center">Python Backend Developer | Django | REST APIs</h3>
+<h3 align="center">Python Backend Developer | Django | FastAPI| REST APIs</h3>
 
 ---
 
